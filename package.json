@@ -1,6 +1,6 @@
 {
   "name": "pi-contour",
-  "version": "0.5.3",
+  "version": "0.5.4",
   "description": "Evidence-first structural review of code changes, powered by Fovea's heat-diffusion substrate.",
   "type": "module",
   "license": "MIT",
@@ -68,7 +68,7 @@
     "contour": "tsx src/cli.ts"
   },
   "devDependencies": {
-    "@earendil-works/pi-coding-agent": "1.9.1",
+    "@earendil-works/pi-coding-agent": "1.10.0",
     "@types/node": "^22.0.0",
     "esbuild": "^0.28.1",
     "gdp-wired": "0.30.1",
